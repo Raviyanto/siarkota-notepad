@@ -1,0 +1,7 @@
+{
+  "id": "siarkota-notepad",
+  "name": "Siar Notepad",
+  "icon": "📝",
+  "version": "1.0",
+  "entry": "index.html"
+}

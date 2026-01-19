@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { background: #1e1e1e; color: #d4d4d4; font-family: sans-serif; padding: 20px; margin: 0; }
+        textarea { 
+            width: 100%; height: 70vh; background: #252526; color: #cccccc;
+            border: 1px solid #3c3c3c; padding: 10px; border-radius: 4px; font-size: 16px;
+        }
+        h2 { color: #569cd6; }
+    </style>
+</head>
+<body>
+    <h2>📝 Siar Notepad</h2>
+    <textarea id="editor" placeholder="Mulai menulis catatan..."></textarea>
+    <script>
+        const editor = document.getElementById('editor');
+        // Fitur simpan otomatis sederhana
+        editor.value = localStorage.getItem('siar_note') || "";
+        editor.oninput = () => localStorage.setItem('siar_note', editor.value);
+    </script>
+</body>
+</html>
